@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Welcome Foodie</title>
+
+  <!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+<!-- AOS -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-brand">Welcome Foodie</div>
+    <div class="loader-ring"></div>
+  </div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="logo">Welcome Foodie</div>
+      <div class="nav-links">
+        <a href="#dishes">Menu</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="btn-primary">Order Now</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero-bg" id="hero">
+    <div class="float-item" style="top:12%;left:8%;">🍔</div>
+    <div class="float-item" style="top:20%;right:10%;animation-delay:1.5s;">🍕</div>
+    <div class="float-item" style="bottom:25%;left:12%;animation-delay:0.8s;">🍜</div>
+    <div class="float-item" style="bottom:18%;right:8%;animation-delay:2.2s;">🍰</div>
+    <div class="hero-content">
+      <div id="hero-label" class="section-label">🔥 Fresh &amp; Hot Every Day</div>
+      <h1 id="hero-heading"><span>Welcome</span><span class="gradient-text">Foodie</span></h1>
+      <p id="hero-sub">Discover the most delicious food near you — crafted with passion, served with love.</p>
+      <div id="hero-btns">
+        <a href="#dishes" class="btn-primary">🍽️ Explore Menu</a>
+        <a href="#about" class="btn-ghost">Our Story →</a>
+      </div>
+      <div id="hero-stats">
+        <div><span class="stat-num">500+</span><span class="stat-label">Dishes</span></div>
+        <div class="stat-divider"></div>
+        <div><span class="stat-num">4.9★</span><span class="stat-label">Rating</span></div>
+        <div class="stat-divider"></div>
+        <div><span class="stat-num">20K+</span><span class="stat-label">Foodies</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED DISHES -->
+  <section id="dishes">
+    <div class="section-header">
+      <div class="section-label">🌟 Chef's Picks</div>
+      <h2>Featured <span class="gradient-text">Dishes</span></h2>
+    </div>
+    <div class="dishes-grid">
+      <div class="dish-card">
+        <div class="dish-img">🍕</div>
+        <div class="dish-info">
+          <div class="dish-top"><h3>Margherita Supreme</h3><span>$18</span></div>
+          <p>Fresh tomatoes, buffalo mozzarella, basil</p>
+          <div class="dish-bottom"><div class="stars">★★★★★</div><button>Add to Cart</button></div>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-img">🍔</div>
+        <div class="dish-info">
+          <div class="dish-top"><h3>Smoky BBQ Stack</h3><span>$22</span></div>
+          <p>Smoked beef patty, cheddar, crispy bacon</p>
+          <div class="dish-bottom"><div class="stars">★★★★★</div><button>Add to Cart</button></div>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-img">🍜</div>
+        <div class="dish-info">
+          <div class="dish-top"><h3>Dragon Ramen</h3><span>$16</span></div>
+          <p>Spicy tonkotsu broth, chashu pork, soft egg</p>
+          <div class="dish-bottom"><div class="stars">★★★★☆</div><button>Add to Cart</button></div>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-img">🌮</div>
+        <div class="dish-info">
+          <div class="dish-top"><h3>Fiesta Tacos</h3><span>$14</span></div>
+          <p>Grilled chicken, avocado salsa, jalapeño</p>
+          <div class="dish-bottom"><div class="stars">★★★★★</div><button>Add to Cart</button></div>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-img">🍣</div>
+        <div class="dish-info">
+          <div class="dish-top"><h3>Volcano Sushi</h3><span>$26</span></div>
+          <p>Spicy tuna, tempura crunch, sriracha aioli</p>
+          <div class="dish-bottom"><div class="stars">★★★★★</div><button>Add to Cart</button></div>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-img">🎂</div>
+        <div class="dish-info">
+          <div class="dish-top"><h3>Molten Lava Cake</h3><span>$12</span></div>
+          <p>Dark chocolate, vanilla gelato, raspberry</p>
+          <div class="dish-bottom"><div class="stars">★★★★★</div><button>Add to Cart</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section id="categories">
+    <div class="section-header">
+      <div class="section-label">🍽️ Browse By Type</div>
+      <h2>Food <span class="gradient-text">Categories</span></h2>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-card"><div class="cat-icon">🍕</div><div>Pizza</div><small>24 items</small></div>
+      <div class="cat-card"><div class="cat-icon">🍔</div><div>Burgers</div><small>18 items</small></div>
+      <div class="cat-card"><div class="cat-icon">🧃</div><div>Drinks</div><small>32 items</small></div>
+      <div class="cat-card"><div class="cat-icon">🍰</div><div>Desserts</div><small>15 items</small></div>
+      <div class="cat-card"><div class="cat-icon">🍜</div><div>Noodles</div><small>20 items</small></div>
+      <div class="cat-card"><div class="cat-icon">🥗</div><div>Salads</div><small>12 items</small></div>
+      <div class="cat-card"><div class="cat-icon">🍣</div><div>Sushi</div><small>28 items</small></div>
+      <div class="cat-card"><div class="cat-icon">🌮</div><div>Mexican</div><small>16 items</small></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-img">
+      <div class="about-emoji">👨‍🍳</div>
+      <div class="about-badges">
+        <div class="badge"><span>15+</span>Years Exp.</div>
+        <div class="badge"><span>3</span>Michelin Stars</div>
+      </div>
+    </div>
+    <div class="about-text">
+      <div class="section-label">👨‍🍳 Our Story</div>
+      <h2>Cooking With <span class="gradient-text">Soul</span> Since 2009</h2>
+      <p>Welcome Foodie was born from a simple idea: that great food should be accessible to everyone.</p>
+      <p>Every dish tells a story — of culture, tradition, and innovation blended with creativity.</p>
+      <div class="about-stats">
+        <div><span>100%</span>Fresh Daily</div>
+        <div><span>0</span>Preservatives</div>
+        <div><span>50+</span>Chef Team</div>
+      </div>
+      <a href="#contact" class="btn-primary">Meet The Team</a>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="section-header">
+      <div class="section-label">💬 What They Say</div>
+      <h2>Foodie <span class="gradient-text">Love</span></h2>
+    </div>
+    <div class="carousel-wrap">
+      <div class="carousel-track-outer">
+        <div class="carousel-track" id="carousel">
+        <div class="review-slide">
+          <div class="quote">❝</div>
+          <p>"Absolutely the best dining experience. The Dragon Ramen is life-changing!"</p>
+          <div class="stars">★★★★★</div>
+          <div class="reviewer">👩‍💼 Priya Sharma — Food Blogger</div>
+        </div>
+        <div class="review-slide">
+          <div class="quote">❝</div>
+          <p>"The Smoky BBQ Stack is straight-up perfection. Crispy, juicy, smoky."</p>
+          <div class="stars">★★★★★</div>
+          <div class="reviewer">👨‍💻 Rahul Verma — Software Engineer</div>
+        </div>
+        <div class="review-slide">
+          <div class="quote">❝</div>
+          <p>"The Molten Lava Cake had us speechless. 10/10 would recommend!"</p>
+          <div class="stars">★★★★★</div>
+          <div class="reviewer">👩‍🎨 Aisha Khan — Designer</div>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button onclick="prevSlide()">←</button>
+        <div class="dots" id="dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+        <button onclick="nextSlide()">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">Welcome Foodie</div>
+        <p>Bringing the world's finest flavors to your table.</p>
+        <div class="socials">
+          <a href="#">📘</a><a href="#">📸</a><a href="#">🐦</a><a href="#">▶️</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#dishes">Featured Dishes</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About Us</a>
+        <a href="#testimonials">Reviews</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>📍 42 Spice Lane, Jubilee Hills, Hyderabad</p>
+        <p>📞 +91 98765 43210</p>
+        <p>✉️ hello@welcomefoodie.com</p>
+        <p>⏰ Mon–Sun, 11AM – 11PM</p>
+      </div>
+    </div>
+    <div class="newsletter">
+      <div>
+        <strong>Get 20% Off Your First Order 🎉</strong>
+        <p>Subscribe for exclusive deals.</p>
+      </div>
+      <div class="newsletter-form">
+        <input type="email" placeholder="your@email.com"/>
+        <button class="btn-primary">Subscribe</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Welcome Foodie. All rights reserved.</span>
+      <div><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
